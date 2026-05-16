@@ -1,7 +1,7 @@
-('Pumpkin Pasties', 'https://images.unsplash.com/photo-1509440159596-0249088772ff', 'Pumpkin recipe'),
+('Pumpkin Pasties', 'https://upload.wikimedia.org/wikipedia/commons/6/60/Pumpkin_Pie.jpg', 'Pumpkin recipe'),
 
-('Pumpkin Tartlets', 'https://images.unsplash.com/photo-1512058564366-18510be2db19', 'Tartlets recipe'),
+('Pumpkin Tartlets', 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Pumpkin_tart.jpg', 'Tartlets recipe'),
 
-('Creamy Pumpkin Soup', 'https://images.unsplash.com/photo-1547592180-85f173990554', 'Soup recipe'),
+('Creamy Pumpkin Soup', 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Pumpkin_soup.jpg', 'Soup recipe'),
 
-('Pumpkin Pancakes', 'https://images.unsplash.com/photo-1528207776546-365bb710ee93', 'Mix ingredients and fry pancakes.');
+('Pumpkin Pancakes', 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Pancakes_with_syrup.jpg', 'Mix ingredients and fry pancakes.');
